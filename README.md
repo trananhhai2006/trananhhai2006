@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://avatars.githubusercontent.com/u/225399976?v=4" width="110" alt="Tran Anh Hai profile photo">
 <img src="assets/banners/frosted-v5.svg" width="80%" alt="TAH · Frosted Aurora · AI Research and Engineering">
 </div>
 
