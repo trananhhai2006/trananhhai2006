@@ -1,7 +1,7 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/banners/hero-v3-mobile-r2.svg">
-  <img width="100%" src="assets/banners/hero-v3.svg" alt="TAH · Tran Anh Hai · AI Research &amp; Engineering · From data to decisions. From models to systems.">
-</picture>
+<div align="center">
+<img src="https://avatars.githubusercontent.com/u/225399976?v=4" width="110" alt="Tran Anh Hai profile photo">
+<img src="assets/banners/frosted-v5.svg" width="80%" alt="TAH · Frosted Aurora · AI Research and Engineering">
+</div>
 
 ## About me
 
@@ -23,6 +23,18 @@ I start with a decision someone needs to make. In my projects, that might mean c
 - **[SafeTruckVision](https://github.com/trananhhai2006/SafeTruckVision)** · The research question is whether a region check can turn detections into useful warnings. Alert accuracy and latency remain open.
 
 ## Featured projects
+
+<div align="center">
+<a href="https://github.com/trananhhai2006/SafeTruckVision"><img width="49%" src="assets/projects/SafeTruckVision-frosted-v5.svg" alt="SafeTruckVision"></a>
+<a href="https://github.com/trananhhai2006/DM26-12-Bosch-Defect-Detection"><img width="49%" src="assets/projects/DM26-12-Bosch-Defect-Detection-frosted-v5.svg" alt="DM26-12-Bosch-Defect-Detection"></a>
+<a href="https://github.com/trananhhai2006/ML11-Electricity-Forecasting"><img width="49%" src="assets/projects/ML11-Electricity-Forecasting-frosted-v5.svg" alt="ML11-Electricity-Forecasting"></a>
+<a href="https://github.com/trananhhai2006/AgriLeaf-Potato-Disease"><img width="49%" src="assets/projects/AgriLeaf-Potato-Disease-frosted-v5.svg" alt="AgriLeaf-Potato-Disease"></a>
+<a href="https://github.com/trananhhai2006/EduGrade-AI"><img width="49%" src="assets/projects/EduGrade-AI-frosted-v5.svg" alt="EduGrade-AI"></a>
+<a href="https://github.com/trananhhai2006/English_App_Backend"><img width="49%" src="assets/projects/English_App_Backend-frosted-v5.svg" alt="English_App_Backend"></a>
+</div>
+
+<details>
+<summary>Detailed project cards and original experiment previews</summary>
 
 <div>
 <a href="https://github.com/trananhhai2006/SafeTruckVision"><picture><source media="(max-width: 600px)" srcset="assets/projects/SafeTruckVision-v3-mobile.svg"><img width="100%" src="assets/projects/SafeTruckVision-v3.svg" alt="SafeTruckVision · Research prototype · Detect people and motorcycles in truck blind spots. MAN TruckScenes · ROI warning study"></picture></a>
@@ -80,6 +92,9 @@ I start with a decision someone needs to make. In my projects, that might mean c
 <div>
 <a href="https://github.com/trananhhai2006/bigdata"><picture><source media="(max-width: 600px)" srcset="assets/projects/bigdata-v3-mobile.svg"><img width="100%" src="assets/projects/bigdata-v3.svg" alt="Streaming News Analytics · Pipeline prototype · Track sentiment as news enters a stream. Airflow ingestion · Streamlit dashboard"></picture></a>
 </div>
+
+
+</details>
 
 ## Technical expertise
 
