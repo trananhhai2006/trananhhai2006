@@ -1,0 +1,37 @@
+name: TAH public analytics and contribution snake
+on:
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/activity.py'
+      - '.github/workflows/activity.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tah-public-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'trananhhai2006/trananhhai2006' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render and validate public data
+        run: python3 scripts/activity.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Publish changed assets
+        run: |
+          git add assets/analytics/*-v3-*.svg assets/animations/snake-v3-*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'docs: refresh public GitHub activity and TAH snake'
+          git push origin HEAD:main
