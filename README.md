@@ -1,153 +1,122 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/banners/hero-v3-mobile.svg">
+  <img width="100%" src="assets/banners/hero-v3.svg" alt="TAH · Tran Anh Hai · AI Research &amp; Engineering · From data to decisions. From models to systems.">
+</picture>
 
-<img src="portfolio/tah-research-v2.svg" alt="Tran Anh Hai — AI Research and Engineering" width="100%" />
+## About me
 
-<br />
+I’m **Tran Anh Hai**, an Artificial Intelligence undergraduate at **Thuyloi University — Ho Chi Minh City Campus**. I work on machine learning, computer vision, data engineering and full-stack applications.
 
-### Building intelligent systems that are measurable, reproducible, and useful.
+I start with a decision someone needs to make. In my projects, that might mean choosing which products to inspect or how much electricity to reserve for tomorrow.
 
-**Artificial Intelligence Undergraduate** · Thuyloi University, Ho Chi Minh City
+[Research](#research-highlights) · [Projects](#featured-projects) · [Tools](#technical-expertise) · [Collaborate](#contact-and-collaboration)
 
-[**Featured work**](#featured-work) &nbsp;·&nbsp; [**Technical expertise**](#technical-expertise) &nbsp;·&nbsp; [**Beyond the models**](#beyond-the-models) &nbsp;·&nbsp; [**Connect**](#connect)
+## Research highlights
 
-[![GitHub profile](https://img.shields.io/badge/GitHub-trananhhai2006-0B1120?style=flat-square&logo=github&logoColor=white)](https://github.com/trananhhai2006)
-![Focus](https://img.shields.io/badge/Focus-Applied_AI_%26_Engineering-4338CA?style=flat-square)
-![Location](https://img.shields.io/badge/Location-Ho_Chi_Minh_City-0891B2?style=flat-square)
+![Bosch · 320 of 1,376 defects found at 1% inspection. Electricity · 46.14 kW MAE. SafeTruckVision · research goal.](assets/diagrams/research-v3.svg)
 
-</div>
+- **[Bosch](https://github.com/trananhhai2006/DM26-12-Bosch-Defect-Detection)** · At the same 1% test budget, Random Forest found 320 defects, Isolation Forest 20 and Local Outlier Factor 12. Even the strongest of these models missed most defects.
+- **[Electricity](https://github.com/trananhhai2006/ML11-Electricity-Forecasting)** · Hist31 reduced MAE by 11.05% against the previous-day baseline. Its 80% interval covered 77.19% of held-out readings, leaving room for calibration.
+- **[SafeTruckVision](https://github.com/trananhhai2006/SafeTruckVision)** · The research question is whether a region check can turn detections into useful warnings. Alert accuracy and latency remain open.
 
----
+## Featured projects
 
-## About
+[![SafeTruckVision · Research prototype · Detect people and motorcycles in truck blind spots. MAN TruckScenes · ROI warning study](assets/projects/SafeTruckVision-v3.svg)](https://github.com/trananhhai2006/SafeTruckVision)
 
-I am an **Artificial Intelligence undergraduate** at **Thuyloi University (Ho Chi Minh City campus)**, working at the intersection of **machine learning, computer vision, data engineering, and software development**.
-
-I enjoy taking projects beyond model training: understanding the data, establishing credible baselines, validating results, building reproducible pipelines, and making the output accessible through practical applications.
-
-> **My approach:** Frame the problem → establish a baseline → evaluate rigorously → build something usable.
-
-## Featured work
-
-### 01 / Industrial AI — Bosch Production Line
-
-<a href="https://github.com/trananhhai2006/DM26-12-Bosch-Defect-Detection">
-  <img src="portfolio/DM26-12-Bosch-Defect-Detection.svg" width="100%" alt="Bosch Defect Detection project" />
-</a>
-
-**[Explore repository →](https://github.com/trananhhai2006/DM26-12-Bosch-Defect-Detection)**
-
-Defect inspection prioritization on industrial production-line data, comparing supervised classification and unsupervised anomaly detection under constrained inspection capacity.
-
-| Scope | Inspection budget | Defects found in experiment |
-|:--|:--|:--|
-| **~1.18M products** | **Top 1%** | **320 / 1,376** |
-
-`Python` · `Random Forest` · `Isolation Forest` · `Local Outlier Factor`
-
-**Engineering emphasis:** fair inspection-budget comparisons, reproducible notebooks, documented experimental limitations, and interpretable evaluation. Results describe an experimental setting, not deployment performance.
-
-### 02 / Predictive Analytics — Electricity Load Forecasting
-
-<a href="https://github.com/trananhhai2006/ML11-Electricity-Forecasting">
-  <img src="portfolio/ML11-Electricity-Forecasting.svg" width="100%" alt="Electricity Load Forecasting project" />
-</a>
-
-**[Explore repository →](https://github.com/trananhhai2006/ML11-Electricity-Forecasting)**
-
-Forecasting electricity consumption across hundreds of customers using a time-aware evaluation protocol, classical baselines, and gradient-boosted models.
-
-| Customers | Evaluation | Test MAE |
-|:--|:--|:--|
-| **370** | **Held-out Nov–Dec 2014** | **46.14 kW** |
-
-`Python` · `scikit-learn` · `HistGradientBoosting` · `Streamlit`
-
-**Engineering emphasis:** leakage-aware validation, walk-forward experiments, error analysis, and prediction-interval evaluation.
-
-<a href="https://github.com/trananhhai2006/ML11-Electricity-Forecasting">
-  <img src="https://raw.githubusercontent.com/trananhhai2006/ML11-Electricity-Forecasting/main/reports/ui_preview/05_1440x900.png" width="100%" alt="Electricity forecasting application preview" />
-</a>
-
-### 03 / Computer Vision — SafeTruckVision
-
-<a href="https://github.com/trananhhai2006/SafeTruckVision">
-  <img src="portfolio/SafeTruckVision.svg" width="100%" alt="SafeTruckVision project" />
-</a>
-
-**[Explore repository →](https://github.com/trananhhai2006/SafeTruckVision)**
-
-Research-oriented computer vision for truck blind-spot awareness, exploring object detection with YOLOv8.
-
-### 04 / Agricultural Vision — AgriLeaf
-
-<a href="https://github.com/trananhhai2006/AgriLeaf-Potato-Disease">
-  <img src="portfolio/AgriLeaf-Potato-Disease.svg" width="100%" alt="AgriLeaf project" />
-</a>
-
-**[Explore repository →](https://github.com/trananhhai2006/AgriLeaf-Potato-Disease)** · **In progress**
-
-Classical image-processing workflows for potato leaf disease imagery, with emphasis on preprocessing, lesion segmentation, and measurable image-analysis results.
+[![Bosch Defect Detection · Evaluated · Rank products for a limited inspection budget. 320 of 1,376 test defects found at 1%](assets/projects/DM26-12-Bosch-Defect-Detection-v3.svg)](https://github.com/trananhhai2006/DM26-12-Bosch-Defect-Detection)
 
 <details>
-<summary><b>More engineering projects</b> — AI applications, RAG, streaming data and software</summary>
+<summary>View original experiment plot · Bosch Defect Detection</summary>
 
-<br />
-
-| Project | Scope |
-|:--|:--|
-| [EduGrade AI](https://github.com/trananhhai2006/EduGrade-AI) | AI-assisted educational assessment and management |
-| [English Learning App](https://github.com/trananhhai2006/English_App_Backend) | Language-learning application and backend engineering |
-| [ASR Model](https://github.com/trananhhai2006/ASR_model) | Automatic speech recognition exploration |
-| [RAG for Course Materials](https://github.com/trananhhai2006/RAG_LLCT) | Retrieval-augmented question answering over educational resources |
-| [Big Data](https://github.com/trananhhai2006/bigdata) | Kafka and PySpark data-processing workflows |
+<img src="https://raw.githubusercontent.com/trananhhai2006/DM26-12-Bosch-Defect-Detection/main/results/figures/overall.png" alt="Original AP and MCC chart for Random, Isolation Forest and LOF" width="590" />
 
 </details>
 
+[![Electricity Forecasting · Evaluated · Predict hourly demand for the next 24 hours. 370 customers · 46.14 kW test MAE](assets/projects/ML11-Electricity-Forecasting-v3.svg)](https://github.com/trananhhai2006/ML11-Electricity-Forecasting)
+
+<details>
+<summary>View original application screenshot · Electricity Forecasting</summary>
+
+<img src="https://raw.githubusercontent.com/trananhhai2006/ML11-Electricity-Forecasting/main/reports/ui_preview/05_1440x900.png" alt="24-hour forecast replay for MT_362 on 25 December 2014" width="790" />
+
+</details>
+
+[![AgriLeaf · In progress · Locate suspected lesions on potato leaves. Study design · implementation pending](assets/projects/AgriLeaf-Potato-Disease-v3.svg)](https://github.com/trananhhai2006/AgriLeaf-Potato-Disease)
+
+[![EduGrade AI · Application prototype · Connect course enrollment and digital exams. AI-assisted question authoring](assets/projects/EduGrade-AI-v3.svg)](https://github.com/trananhhai2006/EduGrade-AI)
+
+[![English Learning App · Application prototype · Practice vocabulary and pronunciation on mobile. Six interface captures in the project guide](assets/projects/English_App_Backend-v3.svg)](https://github.com/trananhhai2006/English_App_Backend)
+
+<details>
+<summary>View original application screenshot · English Learning App</summary>
+
+<img src="https://github.com/user-attachments/assets/ec80edff-c395-4883-85e7-64c337fd7d2a" alt="English Learning app launch screen" width="205" />
+
+</details>
+
+[![Speech Recognition · Training logged · Convert speech recordings into text with CTC. Training loss logged · validation pending](assets/projects/ASR_model-v3.svg)](https://github.com/trananhhai2006/ASR_model)
+
+[![RAG for Course Materials · Desktop prototype · Retrieve course passages for study questions. Retrieval and quiz workflows](assets/projects/RAG_LLCT-v3.svg)](https://github.com/trananhhai2006/RAG_LLCT)
+
+[![Streaming News Analytics · Pipeline prototype · Track sentiment as news enters a stream. Airflow ingestion · Streamlit dashboard](assets/projects/bigdata-v3.svg)](https://github.com/trananhhai2006/bigdata)
+
 ## Technical expertise
 
-| Area | Tools and frameworks |
-|:--|:--|
-| **Machine learning** | Python · scikit-learn · PyTorch · TensorFlow |
-| **Computer vision** | OpenCV · YOLO · image preprocessing |
-| **Data engineering** | pandas · PostgreSQL · Kafka · PySpark |
-| **Application development** | React · TypeScript · Flutter · Spring Boot |
-| **Development workflow** | Git · GitHub · Docker · Jupyter · VS Code |
+![Machine learning, data engineering, backend, mobile and web, development tools and generative AI](assets/icons/stack-v3.svg)
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,postgres,kafka,react,ts,flutter,spring,docker,git&perline=6" alt="Selected technologies" />
-</div>
+[Model training](https://github.com/trananhhai2006/ASR_model/blob/main/requirements.txt) · [Streaming pipeline](https://github.com/trananhhai2006/bigdata) · [Backend dependencies](https://github.com/trananhhai2006/EduGrade-AI/blob/main/BE/requirements.txt) · [Retrieval](https://github.com/trananhhai2006/RAG_LLCT/tree/main/app/rag)
 
-## Beyond the models
+## AI engineering workflow
 
-The parts of engineering I care about most:
+![Data collection → EDA → Preprocessing → Feature engineering → Model training → Evaluation → Deployment → Monitoring](assets/diagrams/workflow-v3.svg)
 
-- **Evaluation before claims.** Use meaningful baselines, appropriate metrics, and transparent limitations.
-- **Reproducibility.** Keep experiment configurations, data handling, notebooks, and reports understandable.
-- **Systems thinking.** Connect data pipelines and models to interfaces, APIs, and practical use cases.
-- **Continuous learning.** Explore applied ML, computer vision, intelligent agents, and reliable software engineering.
+I compare models against a baseline before connecting them to an interface. Deployment and monitoring are design goals for projects that move beyond offline evaluation.
 
-## GitHub activity
+## Research and learning timeline
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=trananhhai2006&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" alt="GitHub contribution statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trananhhai2006&layout=compact&hide_border=true&theme=transparent&langs_count=6" height="165" alt="Most-used GitHub repository languages" />
-</div>
+Dates mark public repository creation. They do not imply a release or completion date.
 
-<sub>Statistics above are provided by a third-party service and may be temporarily unavailable. Language distribution reflects public repository code, not overall proficiency.</sub>
+| 2026 | Track | Work |
+| --- | --- | --- |
+| Jan–Feb | Application development | English Learning App and EduGrade AI · mobile clients, APIs and educational workflows |
+| Oct 15 | Model training | Speech recognition · CTC experiments and loss tracking |
+| Oct 22 | Research project | SafeTruckVision · truck blind-spot detection |
+| Oct 24–28 | Data and retrieval | Streaming news analytics and retrieval over course materials |
+| Dec 9–10 | Academic projects | ML11 forecasting and DM26-12 industrial defect detection |
+| Dec 17 | In progress · coursework | AgriLeaf · image-processing study design |
 
-## Connect
+## GitHub analytics
 
-I am interested in **applied AI projects, research collaboration, and opportunities to learn from engineering teams**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/analytics/stats-v3-dark.svg">
+  <img width="100%" src="assets/analytics/stats-v3-light.svg" alt="Public repository statistics, language counts and contribution streak">
+</picture>
 
-<div align="center">
+Language counts use one primary language per public non-fork repository. The streak ends on the most recent calendar day, or yesterday if today is empty. [Method and refresh policy](docs/DESIGN_SYSTEM.md) · [Live repositories](https://github.com/trananhhai2006?tab=repositories)
 
-[**GitHub**](https://github.com/trananhhai2006) &nbsp;·&nbsp; [**All repositories**](https://github.com/trananhhai2006?tab=repositories)
+## Contribution activity
 
-<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animations/snake-v3-dark.svg">
+  <img width="100%" src="assets/animations/snake-v3-light.svg" alt="GitHub contribution calendar with an animated TAH snake">
+</picture>
 
-**TRAN ANH HAI**  
-*Build carefully. Evaluate honestly. Improve continuously.*
+<details>
+<summary>Static activity graph</summary>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/analytics/calendar-v3-dark.svg">
+  <img width="100%" src="assets/analytics/calendar-v3-light.svg" alt="Public contribution activity by day">
+</picture>
 
-<sub>Project figures are documented experiment results rather than production guarantees.</sub>
+</details>
+
+[Public contribution history](https://github.com/trananhhai2006) · [Daily refresh](https://github.com/trananhhai2006/trananhhai2006/actions/workflows/activity.yml)
+
+## Contact and collaboration
+
+I welcome research discussions, reproducibility checks and applied AI collaborations. For a technical question, open an issue in the relevant project and include the experiment or example you’re looking at.
+
+[GitHub · @trananhhai2006](https://github.com/trananhhai2006) · [Browse repositories](https://github.com/trananhhai2006?tab=repositories)
+
+![TAH · Build carefully. Evaluate honestly. Improve continuously.](assets/branding/footer-v3.svg)
