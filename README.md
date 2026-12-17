@@ -13,7 +13,10 @@ I start with a decision someone needs to make. In my projects, that might mean c
 
 ## Research highlights
 
-![Bosch · 320 of 1,376 defects found at 1% inspection. Electricity · 46.14 kW MAE. SafeTruckVision · research goal.](assets/diagrams/research-v3.svg)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/diagrams/research-v3-mobile.svg">
+  <img width="100%" src="assets/diagrams/research-v3.svg" alt="Bosch · 320 of 1,376 defects found at 1% inspection. Electricity · 46.14 kW MAE. SafeTruckVision · research goal.">
+</picture>
 
 - **[Bosch](https://github.com/trananhhai2006/DM26-12-Bosch-Defect-Detection)** · At the same 1% test budget, Random Forest found 320 defects, Isolation Forest 20 and Local Outlier Factor 12. Even the strongest of these models missed most defects.
 - **[Electricity](https://github.com/trananhhai2006/ML11-Electricity-Forecasting)** · Hist31 reduced MAE by 11.05% against the previous-day baseline. Its 80% interval covered 77.19% of held-out readings, leaving room for calibration.
@@ -21,15 +24,13 @@ I start with a decision someone needs to make. In my projects, that might mean c
 
 ## Featured projects
 
-<a href="https://github.com/trananhhai2006/SafeTruckVision"><picture>
-  <source media="(max-width: 600px)" srcset="assets/projects/SafeTruckVision-v3-mobile.svg">
-  <img width="100%" src="assets/projects/SafeTruckVision-v3.svg" alt="SafeTruckVision · Research prototype · Detect people and motorcycles in truck blind spots. MAN TruckScenes · ROI warning study">
-</picture></a>
+<div>
+<a href="https://github.com/trananhhai2006/SafeTruckVision"><picture><source media="(max-width: 600px)" srcset="assets/projects/SafeTruckVision-v3-mobile.svg"><img width="100%" src="assets/projects/SafeTruckVision-v3.svg" alt="SafeTruckVision · Research prototype · Detect people and motorcycles in truck blind spots. MAN TruckScenes · ROI warning study"></picture></a>
+</div>
 
-<a href="https://github.com/trananhhai2006/DM26-12-Bosch-Defect-Detection"><picture>
-  <source media="(max-width: 600px)" srcset="assets/projects/DM26-12-Bosch-Defect-Detection-v3-mobile.svg">
-  <img width="100%" src="assets/projects/DM26-12-Bosch-Defect-Detection-v3.svg" alt="Bosch Defect Detection · Evaluated · Rank products for a limited inspection budget. 320 of 1,376 test defects found at 1%">
-</picture></a>
+<div>
+<a href="https://github.com/trananhhai2006/DM26-12-Bosch-Defect-Detection"><picture><source media="(max-width: 600px)" srcset="assets/projects/DM26-12-Bosch-Defect-Detection-v3-mobile.svg"><img width="100%" src="assets/projects/DM26-12-Bosch-Defect-Detection-v3.svg" alt="Bosch Defect Detection · Evaluated · Rank products for a limited inspection budget. 320 of 1,376 test defects found at 1%"></picture></a>
+</div>
 
 <details>
 <summary>View original experiment plot · Bosch Defect Detection</summary>
@@ -38,10 +39,9 @@ I start with a decision someone needs to make. In my projects, that might mean c
 
 </details>
 
-<a href="https://github.com/trananhhai2006/ML11-Electricity-Forecasting"><picture>
-  <source media="(max-width: 600px)" srcset="assets/projects/ML11-Electricity-Forecasting-v3-mobile.svg">
-  <img width="100%" src="assets/projects/ML11-Electricity-Forecasting-v3.svg" alt="Electricity Forecasting · Evaluated · Predict hourly demand for the next 24 hours. 370 customers · 46.14 kW test MAE">
-</picture></a>
+<div>
+<a href="https://github.com/trananhhai2006/ML11-Electricity-Forecasting"><picture><source media="(max-width: 600px)" srcset="assets/projects/ML11-Electricity-Forecasting-v3-mobile.svg"><img width="100%" src="assets/projects/ML11-Electricity-Forecasting-v3.svg" alt="Electricity Forecasting · Evaluated · Predict hourly demand for the next 24 hours. 370 customers · 46.14 kW test MAE"></picture></a>
+</div>
 
 <details>
 <summary>View original application screenshot · Electricity Forecasting</summary>
@@ -50,20 +50,17 @@ I start with a decision someone needs to make. In my projects, that might mean c
 
 </details>
 
-<a href="https://github.com/trananhhai2006/AgriLeaf-Potato-Disease"><picture>
-  <source media="(max-width: 600px)" srcset="assets/projects/AgriLeaf-Potato-Disease-v3-mobile.svg">
-  <img width="100%" src="assets/projects/AgriLeaf-Potato-Disease-v3.svg" alt="AgriLeaf · In progress · Locate suspected lesions on potato leaves. Study design · implementation pending">
-</picture></a>
+<div>
+<a href="https://github.com/trananhhai2006/AgriLeaf-Potato-Disease"><picture><source media="(max-width: 600px)" srcset="assets/projects/AgriLeaf-Potato-Disease-v3-mobile.svg"><img width="100%" src="assets/projects/AgriLeaf-Potato-Disease-v3.svg" alt="AgriLeaf · In progress · Locate suspected lesions on potato leaves. Study design · implementation pending"></picture></a>
+</div>
 
-<a href="https://github.com/trananhhai2006/EduGrade-AI"><picture>
-  <source media="(max-width: 600px)" srcset="assets/projects/EduGrade-AI-v3-mobile.svg">
-  <img width="100%" src="assets/projects/EduGrade-AI-v3.svg" alt="EduGrade AI · Application prototype · Connect course enrollment and digital exams. AI-assisted question authoring">
-</picture></a>
+<div>
+<a href="https://github.com/trananhhai2006/EduGrade-AI"><picture><source media="(max-width: 600px)" srcset="assets/projects/EduGrade-AI-v3-mobile.svg"><img width="100%" src="assets/projects/EduGrade-AI-v3.svg" alt="EduGrade AI · Application prototype · Connect course enrollment and digital exams. AI-assisted question authoring"></picture></a>
+</div>
 
-<a href="https://github.com/trananhhai2006/English_App_Backend"><picture>
-  <source media="(max-width: 600px)" srcset="assets/projects/English_App_Backend-v3-mobile.svg">
-  <img width="100%" src="assets/projects/English_App_Backend-v3.svg" alt="English Learning App · Application prototype · Practice vocabulary and pronunciation on mobile. Six interface captures in the project guide">
-</picture></a>
+<div>
+<a href="https://github.com/trananhhai2006/English_App_Backend"><picture><source media="(max-width: 600px)" srcset="assets/projects/English_App_Backend-v3-mobile.svg"><img width="100%" src="assets/projects/English_App_Backend-v3.svg" alt="English Learning App · Application prototype · Practice vocabulary and pronunciation on mobile. Six interface captures in the project guide"></picture></a>
+</div>
 
 <details>
 <summary>View original application screenshot · English Learning App</summary>
@@ -72,30 +69,33 @@ I start with a decision someone needs to make. In my projects, that might mean c
 
 </details>
 
-<a href="https://github.com/trananhhai2006/ASR_model"><picture>
-  <source media="(max-width: 600px)" srcset="assets/projects/ASR_model-v3-mobile.svg">
-  <img width="100%" src="assets/projects/ASR_model-v3.svg" alt="Speech Recognition · Training logged · Convert speech recordings into text with CTC. Training loss logged · validation pending">
-</picture></a>
+<div>
+<a href="https://github.com/trananhhai2006/ASR_model"><picture><source media="(max-width: 600px)" srcset="assets/projects/ASR_model-v3-mobile.svg"><img width="100%" src="assets/projects/ASR_model-v3.svg" alt="Speech Recognition · Training logged · Convert speech recordings into text with CTC. Training loss logged · validation pending"></picture></a>
+</div>
 
-<a href="https://github.com/trananhhai2006/RAG_LLCT"><picture>
-  <source media="(max-width: 600px)" srcset="assets/projects/RAG_LLCT-v3-mobile.svg">
-  <img width="100%" src="assets/projects/RAG_LLCT-v3.svg" alt="RAG for Course Materials · Desktop prototype · Retrieve course passages for study questions. Retrieval and quiz workflows">
-</picture></a>
+<div>
+<a href="https://github.com/trananhhai2006/RAG_LLCT"><picture><source media="(max-width: 600px)" srcset="assets/projects/RAG_LLCT-v3-mobile.svg"><img width="100%" src="assets/projects/RAG_LLCT-v3.svg" alt="RAG for Course Materials · Desktop prototype · Retrieve course passages for study questions. Retrieval and quiz workflows"></picture></a>
+</div>
 
-<a href="https://github.com/trananhhai2006/bigdata"><picture>
-  <source media="(max-width: 600px)" srcset="assets/projects/bigdata-v3-mobile.svg">
-  <img width="100%" src="assets/projects/bigdata-v3.svg" alt="Streaming News Analytics · Pipeline prototype · Track sentiment as news enters a stream. Airflow ingestion · Streamlit dashboard">
-</picture></a>
+<div>
+<a href="https://github.com/trananhhai2006/bigdata"><picture><source media="(max-width: 600px)" srcset="assets/projects/bigdata-v3-mobile.svg"><img width="100%" src="assets/projects/bigdata-v3.svg" alt="Streaming News Analytics · Pipeline prototype · Track sentiment as news enters a stream. Airflow ingestion · Streamlit dashboard"></picture></a>
+</div>
 
 ## Technical expertise
 
-![Machine learning, data engineering, backend, mobile and web, development tools and generative AI](assets/icons/stack-v3.svg)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/icons/stack-v3-mobile.svg">
+  <img width="100%" src="assets/icons/stack-v3.svg" alt="Machine learning, data engineering, backend, mobile and web, development tools and generative AI">
+</picture>
 
 [Model training](https://github.com/trananhhai2006/ASR_model/blob/main/requirements.txt) · [Streaming pipeline](https://github.com/trananhhai2006/bigdata) · [Backend dependencies](https://github.com/trananhhai2006/EduGrade-AI/blob/main/BE/requirements.txt) · [Retrieval](https://github.com/trananhhai2006/RAG_LLCT/tree/main/app/rag)
 
 ## AI engineering workflow
 
-![Data collection → EDA → Preprocessing → Feature engineering → Model training → Evaluation → Deployment → Monitoring](assets/diagrams/workflow-v3.svg)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/diagrams/workflow-v3-mobile.svg">
+  <img width="100%" src="assets/diagrams/workflow-v3.svg" alt="Data collection → EDA → Preprocessing → Feature engineering → Model training → Evaluation → Deployment → Monitoring">
+</picture>
 
 I compare models against a baseline before connecting them to an interface. Deployment and monitoring are design goals for projects that move beyond offline evaluation.
 
