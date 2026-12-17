@@ -1,5 +1,5 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/banners/hero-v3-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/banners/hero-v3-mobile-r2.svg">
   <img width="100%" src="assets/banners/hero-v3.svg" alt="TAH · Tran Anh Hai · AI Research &amp; Engineering · From data to decisions. From models to systems.">
 </picture>
 
@@ -21,9 +21,15 @@ I start with a decision someone needs to make. In my projects, that might mean c
 
 ## Featured projects
 
-[![SafeTruckVision · Research prototype · Detect people and motorcycles in truck blind spots. MAN TruckScenes · ROI warning study](assets/projects/SafeTruckVision-v3.svg)](https://github.com/trananhhai2006/SafeTruckVision)
+<a href="https://github.com/trananhhai2006/SafeTruckVision"><picture>
+  <source media="(max-width: 600px)" srcset="assets/projects/SafeTruckVision-v3-mobile.svg">
+  <img width="100%" src="assets/projects/SafeTruckVision-v3.svg" alt="SafeTruckVision · Research prototype · Detect people and motorcycles in truck blind spots. MAN TruckScenes · ROI warning study">
+</picture></a>
 
-[![Bosch Defect Detection · Evaluated · Rank products for a limited inspection budget. 320 of 1,376 test defects found at 1%](assets/projects/DM26-12-Bosch-Defect-Detection-v3.svg)](https://github.com/trananhhai2006/DM26-12-Bosch-Defect-Detection)
+<a href="https://github.com/trananhhai2006/DM26-12-Bosch-Defect-Detection"><picture>
+  <source media="(max-width: 600px)" srcset="assets/projects/DM26-12-Bosch-Defect-Detection-v3-mobile.svg">
+  <img width="100%" src="assets/projects/DM26-12-Bosch-Defect-Detection-v3.svg" alt="Bosch Defect Detection · Evaluated · Rank products for a limited inspection budget. 320 of 1,376 test defects found at 1%">
+</picture></a>
 
 <details>
 <summary>View original experiment plot · Bosch Defect Detection</summary>
@@ -32,7 +38,10 @@ I start with a decision someone needs to make. In my projects, that might mean c
 
 </details>
 
-[![Electricity Forecasting · Evaluated · Predict hourly demand for the next 24 hours. 370 customers · 46.14 kW test MAE](assets/projects/ML11-Electricity-Forecasting-v3.svg)](https://github.com/trananhhai2006/ML11-Electricity-Forecasting)
+<a href="https://github.com/trananhhai2006/ML11-Electricity-Forecasting"><picture>
+  <source media="(max-width: 600px)" srcset="assets/projects/ML11-Electricity-Forecasting-v3-mobile.svg">
+  <img width="100%" src="assets/projects/ML11-Electricity-Forecasting-v3.svg" alt="Electricity Forecasting · Evaluated · Predict hourly demand for the next 24 hours. 370 customers · 46.14 kW test MAE">
+</picture></a>
 
 <details>
 <summary>View original application screenshot · Electricity Forecasting</summary>
@@ -41,11 +50,20 @@ I start with a decision someone needs to make. In my projects, that might mean c
 
 </details>
 
-[![AgriLeaf · In progress · Locate suspected lesions on potato leaves. Study design · implementation pending](assets/projects/AgriLeaf-Potato-Disease-v3.svg)](https://github.com/trananhhai2006/AgriLeaf-Potato-Disease)
+<a href="https://github.com/trananhhai2006/AgriLeaf-Potato-Disease"><picture>
+  <source media="(max-width: 600px)" srcset="assets/projects/AgriLeaf-Potato-Disease-v3-mobile.svg">
+  <img width="100%" src="assets/projects/AgriLeaf-Potato-Disease-v3.svg" alt="AgriLeaf · In progress · Locate suspected lesions on potato leaves. Study design · implementation pending">
+</picture></a>
 
-[![EduGrade AI · Application prototype · Connect course enrollment and digital exams. AI-assisted question authoring](assets/projects/EduGrade-AI-v3.svg)](https://github.com/trananhhai2006/EduGrade-AI)
+<a href="https://github.com/trananhhai2006/EduGrade-AI"><picture>
+  <source media="(max-width: 600px)" srcset="assets/projects/EduGrade-AI-v3-mobile.svg">
+  <img width="100%" src="assets/projects/EduGrade-AI-v3.svg" alt="EduGrade AI · Application prototype · Connect course enrollment and digital exams. AI-assisted question authoring">
+</picture></a>
 
-[![English Learning App · Application prototype · Practice vocabulary and pronunciation on mobile. Six interface captures in the project guide](assets/projects/English_App_Backend-v3.svg)](https://github.com/trananhhai2006/English_App_Backend)
+<a href="https://github.com/trananhhai2006/English_App_Backend"><picture>
+  <source media="(max-width: 600px)" srcset="assets/projects/English_App_Backend-v3-mobile.svg">
+  <img width="100%" src="assets/projects/English_App_Backend-v3.svg" alt="English Learning App · Application prototype · Practice vocabulary and pronunciation on mobile. Six interface captures in the project guide">
+</picture></a>
 
 <details>
 <summary>View original application screenshot · English Learning App</summary>
@@ -54,11 +72,20 @@ I start with a decision someone needs to make. In my projects, that might mean c
 
 </details>
 
-[![Speech Recognition · Training logged · Convert speech recordings into text with CTC. Training loss logged · validation pending](assets/projects/ASR_model-v3.svg)](https://github.com/trananhhai2006/ASR_model)
+<a href="https://github.com/trananhhai2006/ASR_model"><picture>
+  <source media="(max-width: 600px)" srcset="assets/projects/ASR_model-v3-mobile.svg">
+  <img width="100%" src="assets/projects/ASR_model-v3.svg" alt="Speech Recognition · Training logged · Convert speech recordings into text with CTC. Training loss logged · validation pending">
+</picture></a>
 
-[![RAG for Course Materials · Desktop prototype · Retrieve course passages for study questions. Retrieval and quiz workflows](assets/projects/RAG_LLCT-v3.svg)](https://github.com/trananhhai2006/RAG_LLCT)
+<a href="https://github.com/trananhhai2006/RAG_LLCT"><picture>
+  <source media="(max-width: 600px)" srcset="assets/projects/RAG_LLCT-v3-mobile.svg">
+  <img width="100%" src="assets/projects/RAG_LLCT-v3.svg" alt="RAG for Course Materials · Desktop prototype · Retrieve course passages for study questions. Retrieval and quiz workflows">
+</picture></a>
 
-[![Streaming News Analytics · Pipeline prototype · Track sentiment as news enters a stream. Airflow ingestion · Streamlit dashboard](assets/projects/bigdata-v3.svg)](https://github.com/trananhhai2006/bigdata)
+<a href="https://github.com/trananhhai2006/bigdata"><picture>
+  <source media="(max-width: 600px)" srcset="assets/projects/bigdata-v3-mobile.svg">
+  <img width="100%" src="assets/projects/bigdata-v3.svg" alt="Streaming News Analytics · Pipeline prototype · Track sentiment as news enters a stream. Airflow ingestion · Streamlit dashboard">
+</picture></a>
 
 ## Technical expertise
 
