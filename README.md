@@ -1,4 +1,4 @@
-![TAH — Tran Anh Hai](portfolio/trananhhai2006.svg)
+![TAH — Tran Anh Hai](portfolio/tah-research-v2.svg)
 
 <div align="center">
 
